@@ -1,4 +1,4 @@
-# .gi# Home-Office-Calculator-Lab 🧾
+ Home-Office-Calculator-Lab 🧾
 
 **Turn a pile of tax paperwork into one calm, review-ready file.**
 
